@@ -44,3 +44,38 @@ h1, h2, h3 {
    font-family: var(--fuentePrincipal);
 }
  
+/** HEADER */
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header__logo {
+    width: 10rem;
+    height: 10rem;
+    margin: 3rem 0;
+}
+
+/** FOOTER */
+footer {
+    background-color: var(--primarioOscuro);
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+.footer__texto{
+    font-family: var(--fuentePrincipal);
+    color: var(--secundario);
+    font-size: 2.2rem;
+}
+
+.navegacion {
+    background-color: var(--primarioOscuro);
+    padding: 1rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
